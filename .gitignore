@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.qodo/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Data files (large CSVs)
+data/raw/*.csv
+data/processed/*.csv
+
+# Trained models (large binary files)
+models/*.joblib
+
+# Reports (generated output)
+reports/plots/*.png
+reports/model_leaderboard.csv
+reports/evaluation_summary.txt
+
+# Streamlit
+.streamlit/
+
+# Misc
+*.log
+run_output.txt
